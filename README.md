@@ -40,9 +40,9 @@ facial-attendance-system/
 
 │ ├── dataset/ # Student images
 
-│ │ ├── 22BAI10032_Bhushan-Kumar.jpg
+│ │ ├── 22BA10852_ABC-Kumar.jpg
 
-│ │ ├── 22BAI10045_Ravi-Kumar.jpg
+│ │ ├── 22BA10045_Ravi-Kumar.jpg
 
 │ └── AI_Class1_attendance.xlsx
 
@@ -109,8 +109,8 @@ classes/ClassName/ClassName_attendance.xlsx
 
 | Roll No    | Name          | 2025-09-07 | 2025-09-08 |
 | ---------- | ------------- | ---------- | ---------- |
-| 22BAI10852 | Bhushan Kumar | Present    | Absent     |
-| 22BAI10045 | Ravi Kumar    | Absent     | Present    |
+| 22BA10852 | ABC Kumar | Present    | Absent     |
+| 22BA10045 | DEF   | Absent     | Present    |
 
 ---
 
